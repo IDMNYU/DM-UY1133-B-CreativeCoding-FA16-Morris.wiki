@@ -114,7 +114,7 @@ Course schedule is subject to change as needed. Assignment information will be d
 
 **week 6:**  
 
-- Midterm due (10.11)
+- Midterm due (10.18)
 - Data structures
 - Strings, text
 
